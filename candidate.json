@@ -1,0 +1,109 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-004944",
+  "title": "Collapse threshold of nonspherical remnants of a supercooled phase transition",
+  "status": "partially_resolved",
+  "contribution_type": "exact_closed_form_reduction_bounds_and_32768_row_archive_audit",
+  "arithmetic": "exact_python_fractions_and_stdlib_math_zero_external_dependencies",
+  "exact_results": {
+    "mean_threshold": "H = T0 + c = theta*(1 + 0.18*a^2) + 0.08*(u - 0.5)",
+    "marginal_collapse_probability": "s1 = Phi_bar(alpha) - 0.5*exp(-alpha^2/2)*erfcx((alpha + 1/beta)/sqrt(2)), alpha=T0/sigma, beta=c/sigma",
+    "strict_ellipticity_bound": "0 < s1 < Phi_bar(T0/sigma)",
+    "sufficient_suppression_condition": "u >= 0.5 (Delta_p >= 0) => s1 < r strictly",
+    "uniform_H_gt_theta_threshold": "a > sqrt(5)/3 = 0.745356 (a^2 > 5/9)",
+    "mass_weighted_sandwich_gamma_036": "(sigma^2 / H)^0.36 < M / s1 < (sigma^2 / T0)^0.36",
+    "dp_sigma_coupling_slope": "d(Delta_p)/d(sigma) = 2/3 (induced by shared uniform variate u)",
+    "full_nonlinear_gr_problem_solved": false
+  },
+  "results_audit": {
+    "files": [
+      "results_0.json.gz",
+      "results_1.json.gz",
+      "results_2.json.gz",
+      "results_3.json.gz"
+    ],
+    "rows_verified": 32768,
+    "schema_errors": 0,
+    "bound_violations": 0,
+    "max_r_rel_err": 1.231e-09,
+    "max_H_rel_err": 1.165e-08,
+    "max_s1_abs_err": 7.837e-11,
+    "max_s1_rel_err": 7.773e-06,
+    "midpoint_rel_err_theory": 1.188e-08,
+    "worst_t3_replay": {
+      "u": 0.004877,
+      "v": 0.705248,
+      "beta": 2.1807,
+      "data_vs_mid_rel": 1.568e-10,
+      "mid_vs_exact_rel": 7.772e-06
+    },
+    "datasets": [
+      {
+        "file": "results_0.json.gz",
+        "task": 0,
+        "scale": 0.25,
+        "rows": 8192,
+        "suppressed": 4591,
+        "enhanced": 3601,
+        "u_lt_half_enhanced": 3601,
+        "u_lt_half_total": 4089,
+        "mean_s1_over_mean_r": 0.444268,
+        "min_H_minus_theta": -0.035398,
+        "max_H_minus_theta": 0.04569
+      },
+      {
+        "file": "results_1.json.gz",
+        "task": 1,
+        "scale": 0.5,
+        "rows": 8192,
+        "suppressed": 5365,
+        "enhanced": 2827,
+        "u_lt_half_enhanced": 2827,
+        "u_lt_half_total": 4122,
+        "mean_s1_over_mean_r": 0.33566,
+        "min_H_minus_theta": -0.021198,
+        "max_H_minus_theta": 0.06336
+      },
+      {
+        "file": "results_2.json.gz",
+        "task": 2,
+        "scale": 0.75,
+        "rows": 8192,
+        "suppressed": 5997,
+        "enhanced": 2195,
+        "u_lt_half_enhanced": 2195,
+        "u_lt_half_total": 4116,
+        "mean_s1_over_mean_r": 0.236712,
+        "min_H_minus_theta": 0.000676,
+        "max_H_minus_theta": 0.093496
+      },
+      {
+        "file": "results_3.json.gz",
+        "task": 3,
+        "scale": 1.0,
+        "rows": 8192,
+        "suppressed": 6332,
+        "enhanced": 1860,
+        "u_lt_half_enhanced": 1860,
+        "u_lt_half_total": 4128,
+        "mean_s1_over_mean_r": 0.168985,
+        "min_H_minus_theta": 0.032892,
+        "max_H_minus_theta": 0.134426
+      }
+    ]
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 bash verify.sh",
+    "check_output_sha256": "0d867b5ce36b1daf7b44ae5190af13ed68f0dedb423006553db3045d7afda660",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/2503.01962",
+    "https://doi.org/10.1103/tfcx-kzqx",
+    "https://arxiv.org/abs/2601.21878",
+    "https://arxiv.org/abs/2601.14412",
+    "https://arxiv.org/abs/2607.15479"
+  ]
+}

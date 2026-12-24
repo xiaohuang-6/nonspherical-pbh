@@ -1,0 +1,11 @@
+PC-004944 VERIFICATION SUMMARY
+manifest: 6/6 artifacts verified (sha256 + bytes)
+exact_algebra: a_*^2=5/9 a_*=0.745356 d(dp)/d(sigma)=2/3 mid_rel_theory=1.188e-08 exact_vs_quad_rel=4.130e-06
+dataset: 32768 rows verified (0 errors, 0 bound violations) max_r_rel=1.231e-09 max_H_rel=1.165e-08 max_s1_abs=7.837e-11 max_s1_rel=7.773e-06
+  task=0 a=0.25 supp=4591/8192 (56.04%) enh=3601/8192 (43.96%) u<0.5_enh=3601/4089 (88.07%) mean_s1/mean_r=0.444268 H-th=[-0.035398,0.045690]
+  task=1 a=0.50 supp=5365/8192 (65.49%) enh=2827/8192 (34.51%) u<0.5_enh=2827/4122 (68.58%) mean_s1/mean_r=0.335660 H-th=[-0.021198,0.063360]
+  task=2 a=0.75 supp=5997/8192 (73.21%) enh=2195/8192 (26.79%) u<0.5_enh=2195/4116 (53.33%) mean_s1/mean_r=0.236712 H-th=[0.000676,0.093496]
+  task=3 a=1.00 supp=6332/8192 (77.29%) enh=1860/8192 (22.71%) u<0.5_enh=1860/4128 (45.06%) mean_s1/mean_r=0.168985 H-th=[0.032892,0.134426]
+worst_t3_replay: u=0.004877 v=0.705248 beta=2.1807 data_vs_mid_rel=1.568e-10 mid_vs_exact_rel=7.772e-06
+tamper_tests: 12/12 rejected
+STATUS: PASS
